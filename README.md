@@ -1,8 +1,8 @@
-\# SauceDemo – End-to-End QA Automation Project
+# SauceDemo – End-to-End QA Automation Project
 
 
 
-\## Project Overview
+## Project Overview
 
 A beginner-level QA portfolio project demonstrating manual testing, UI automation, API testing practice, and SQL testing practice using the SauceDemo demo e-commerce application.
 
@@ -12,7 +12,7 @@ The UI automation suite is developed using Python, Selenium WebDriver, and Pytes
 
 
 
-\## Tools \& Technologies
+## Tools \& Technologies
 
 \- Python
 
@@ -32,11 +32,11 @@ The UI automation suite is developed using Python, Selenium WebDriver, and Pytes
 
 
 
-\## Testing Scope
+## Testing Scope
 
 
 
-\### Manual Testing
+### Manual Testing
 
 \- Login and authentication
 
@@ -52,7 +52,7 @@ The UI automation suite is developed using Python, Selenium WebDriver, and Pytes
 
 
 
-\### UI Automation Testing
+### UI Automation Testing
 
 \- Login page visibility
 
@@ -70,13 +70,13 @@ The UI automation suite is developed using Python, Selenium WebDriver, and Pytes
 
 
 
-\### API and SQL Practice
+### API and SQL Practice
 
 Separate API and SQL practice exercises were completed as part of this QA learning project. They are practice activities and are not represented as direct integrations with SauceDemo's backend.
 
 
 
-\## Automation Framework Structure
+## Automation Framework Structure
 
 
 
@@ -128,11 +128,11 @@ SauceDemo\_Automation/
 
 
 
-\## How to Run the Project
+## How to Run the Project
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -144,7 +144,7 @@ git clone YOUR\_GITHUB\_REPOSITORY\_URL
 
 
 
-\### 2. Install dependencies
+### 2. Install dependencies
 
 
 
@@ -156,7 +156,7 @@ pip install -r requirements.txt
 
 
 
-\### 3. Run all automation tests
+### 3. Run all automation tests
 
 
 
@@ -168,7 +168,7 @@ python -m pytest tests -v
 
 
 
-\### 4. Generate an HTML report
+### 4. Generate an HTML report
 
 
 
@@ -180,7 +180,7 @@ python -m pytest tests -v --html=reports/report.html --self-contained-html
 
 
 
-\## Test Execution Results
+## Test Execution Results
 
 
 
@@ -196,7 +196,7 @@ The results reflect the latest successful local test execution.
 
 
 
-\## Application Under Test
+## Application Under Test
 
 
 
@@ -208,7 +208,7 @@ This is a publicly available demo application. Synthetic test data was used. No 
 
 
 
-\## Disclaimer
+## Disclaimer
 
 
 
